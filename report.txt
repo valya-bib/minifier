@@ -1,0 +1,22 @@
+Файл                               До (байт) После (байт)
+images/brown.png                      1808188      184230
+images/fabric.png                     3316812      493298
+images/jacket.webp                      40106       40106
+images/logo.webp                       260070      260070
+images/paper.svg                          244         244
+images/pin.png                         950375      173998
+images/pocket.png                     2103099      277230
+images/rays.svg                           302         302
+images/silver.webp                     306006      306006
+images/star.svg                           358         358
+images/strips.webp                     342934      342934
+images/tee-brown.webp                  152996      152996
+images/tee-white.webp                  109738      109738
+images/tiger.webp                      207470      207470
+style.css                               11952        8341
+script.js                                3122        1854
+animations.js                            1101         665
+libraries/ScrollTrigger.min.js          44157       44157
+libraries/gsap.min.js                   72435       72435
+index.html                              10543        8096
+Итого                                 9742008     2684528

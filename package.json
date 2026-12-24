@@ -1,0 +1,19 @@
+{
+  "name": "misfit-build",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "clean-css": "^5.3.3",
+    "html-minifier-terser": "^7.2.0",
+    "sharp": "^0.35.6",
+    "terser": "^5.51.4"
+  }
+}
